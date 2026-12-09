@@ -1,7 +1,7 @@
 # Bitácora digital de mantenimiento del Diamond DA20-C1
 
 **Asignatura:** Lógica de Programación  
-**Integrante:** [Tu nombre completo]  
+**Integrante:** Dimas Daniel Yunda Burgos
 **Fecha:** 9 de diciembre de 2026
 
 ## Objetivo
