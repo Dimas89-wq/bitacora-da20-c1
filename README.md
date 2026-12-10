@@ -6,15 +6,24 @@
 
 ## Objetivo
 
-Desarrollar un programa de consola en Python para registrar los cambios de aceite y filtro y las revisiones de neumáticos de una aeronave Diamond DA20-C1. El prototipo utilizará datos simulados.
+Desarrollar un programa de consola en Python para registrar los cambios de aceite y filtro y las revisiones de neumáticos de una aeronave Diamond DA20-C1.El prototipo utiliza datos simulados
 
-## Funcionalidades previstas
+## Funcionalidades implementadas
 
-- Registrar la fecha y las horas de la aeronave en cada cambio de aceite y filtro.
-- Consultar el último cambio y mostrar un aviso cuando se alcance el límite de horas o la fecha configurada para el ejercicio.
-- Registrar la revisión de cada neumático según su posición (principal izquierda, principal derecha o de nariz).
-- Consultar las observaciones pendientes de cada rueda y marcar una observación como atendida.
+- Registrar la fecha y las horas acumuladas de la aeronave en cada cambio de aceite y filtro.
+- Registrar la posición del neumático revisado, la observación y su estado: pendiente o atendida.
+- Consultar en el mismo menú el historial de cambios de aceite y las revisiones de neumáticos.
+- Validar que las horas sean números enteros no negativos y que las opciones de rueda y seguimiento sean válidas.
 
+## Cómo ejecutar el programa
+
+Con Python 3 instalado, abre una terminal en la carpeta del proyecto y ejecuta `python Bitacora.py`.
+Para salir, elige la opción `0`.
+
+## Alcance del prototipo
+
+El programa utiliza datos simulados. Los registros se conservan en memoria
+durante la ejecución y se pierden al cerrar el programa.
 ## Avance de la semana 3
 
-Se diseñó el diagrama de arquitectura y se probó el menú en RAPTOR. Las cinco pruebas cubrieron las opciones de aceite, neumáticos y consulta, el ingreso de una opción inválida y la salida del programa. La implementación en Python corresponde a la siguiente etapa.
+Se diseñó el diagrama de arquitectura y se probó el menú en RAPTOR. Las cinco pruebas cubrieron las opciones de aceite, neumáticos y consulta, el ingreso de una opción inválida y la salida del programa. Después de probar el menú en RAPTOR, se implementó y probó la versión de consola en Python
